@@ -1,0 +1,89 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #100a07;
+  color: #fff0d5;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+    env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+main { max-width: 817px; margin-inline: auto; }
+[hidden] { display: none !important; }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.bookshelf { position: relative; }
+.bookshelf img { display: block; width: 100%; height: auto; }
+.book {
+  color: inherit;
+  text-decoration: none;
+  position: absolute;
+  left: var(--left);
+  top: var(--top);
+  width: var(--width);
+  height: var(--height);
+  border: 0;
+  border-radius: 0.25rem;
+  background: transparent;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+@media (hover: hover) {
+  .book:hover { background: rgb(255 222 153 / 10%); }
+}
+.book:active { background: rgb(255 222 153 / 18%); }
+.book:focus-visible { outline: 3px solid #ffe0a3; outline-offset: -4px; }
+.image-error { padding-inline: 1rem; }
+.bookshelf.image-unavailable #book-regions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 0.5rem;
+  padding: 1rem;
+}
+.image-unavailable .book {
+  display: block;
+  position: static;
+  width: auto;
+  height: auto;
+  min-height: 44px;
+  padding: 0.75rem;
+  background: #392318;
+  text-align: left;
+}
+.image-unavailable .book span {
+  position: static;
+  width: auto;
+  height: auto;
+  clip-path: none;
+  white-space: normal;
+}
+dialog {
+  width: min(28rem, calc(100% - 2rem));
+  padding: 1.25rem;
+  background: #291a12;
+  color: inherit;
+  border: 1px solid #a77849;
+  border-radius: 0.75rem;
+}
+dialog::backdrop { background: rgb(0 0 0 / 65%); }
+dialog h2 { margin: 0; font-size: 1.25rem; }
+dialog p { line-height: 1.5; }
+dialog form { display: flex; justify-content: flex-end; }
+button { color: inherit; font: inherit; }
+dialog button {
+  min-height: 44px;
+  padding-inline: 1.1rem;
+  background: #4b3021;
+  border: 1px solid #c09161;
+  border-radius: 0.4rem;
+  cursor: pointer;
+}
+.image-unavailable #book-regions > div { display: contents; }
