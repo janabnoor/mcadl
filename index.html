@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Nehru College of Management – MCA Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1 class="visually-hidden">Nehru College of Management – MCA Digital Library</h1>
+    <p id="instructions" class="visually-hidden">Select a subject to open its Google Drive study material in a new tab.</p>
+    <div class="bookshelf" aria-describedby="instructions">
+      <img id="shelf-image" src="images/NCM_MCA_Digital_Library.png" width="817" height="2048"
+        alt="Walnut bookshelf showing subjects and electives for Semesters I, II and III.">
+      <div id="book-regions"></div>
+    </div>
+    <p id="image-error" class="image-error" role="status" hidden>The bookshelf image could not load. You can still select a subject below.</p>
+    <noscript><p class="image-error">Enable JavaScript to select books and open study materials.</p></noscript>
+    <dialog id="notice" aria-labelledby="notice-title" aria-describedby="notice-message">
+      <h2 id="notice-title"></h2>
+      <p id="notice-message"></p>
+      <form method="dialog"><button autofocus>Close</button></form>
+    </dialog>
+  </main>
+</body>
+</html>
