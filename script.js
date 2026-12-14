@@ -15,7 +15,8 @@ const pdfLibrary = {
   "machine-learning": "https://drive.google.com/file/d/1rjKg_0jJ34QYxE65jZ-iDxJmOG-MX-Zr/view?usp=drive_link",
   "computer-networks": "",
   "data-mining-and-data-visualization": "",
-  "generative-ai-and-prompt-engineering": "",
+  "generative-ai-and-prompt-engineering": "https://drive.google.com/open?id=1m9HKagGqXKz-kVsZx2uxSzTcPEmKZGLu
+",
   "ai-and-cyber-security": "",
   "e-learning": "",
   "full-stack-development-devops": "",
